@@ -40,8 +40,8 @@ If you no longer want to use Meteocat Card:
 
 ---
 
-📌 Continue to [Contributing](Contributing).
+📌 Continue to [Troubleshooting](Troubleshooting).
 
 ---
 
-[◀️ Configuration](Configuration) | [Contributing ▶️](Contributing)
+[◀️ Configuration](Configuration) | [Troubleshooting ▶️](Troubleshooting)

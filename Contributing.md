@@ -74,4 +74,4 @@ We welcome contributions in any form: bug reports, new features, or improvements
 ---
 
 
-⬅️ [Uninstallation](Uninstallation) | ➡️ [License](License)
+⬅️ [Troubleshooting](Troubleshooting) | ➡️ [License](License)

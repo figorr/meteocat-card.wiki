@@ -19,7 +19,8 @@ Supports animated or static icons with day/night variants, and shows hourly and 
 
 - [Installation](Installation)
 - [Configuration](Configuration)   
-- [Uninstallation](Uninstallation)    
+- [Uninstallation](Uninstallation)
+- [Troubleshooting](Troubleshooting)    
 - [Contributing](Contributing)  
 - [License](License)
 
