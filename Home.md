@@ -1,1 +1,28 @@
-Welcome to the Meteocard Card wiki!
+# 🌤️ Meteocat Card
+![Meteocat Banner](images/banner.png)
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+![JavaScript](https://img.shields.io/badge/language-JavaScript-yellow)
+[![hacs_badge](https://img.shields.io/badge/HACS-Default-orange.svg)](https://github.com/hacs/plugin)
+[![Validate](https://github.com/figorr/meteocat-card/actions/workflows/validate.yaml/badge.svg)](https://github.com/figorr/meteocat-card/actions/workflows/validate.yaml)
+[![Release](https://github.com/figorr/meteocat-card/actions/workflows/release.yml/badge.svg)](https://github.com/figorr/meteocat-card/actions/workflows/release.yml)
+![GitHub all releases](https://img.shields.io/github/downloads/figorr/meteocat-card/total)
+![GitHub release](https://img.shields.io/github/downloads/figorr/meteocat-card/latest/total)
+![Latest release](https://img.shields.io/github/v/release/figorr/meteocat-card?label=latest)
+
+## Welcome to the Meteocard Card wiki!
+
+Meteocat Card i a custom Lovelace card for Home Assistant to display weather data from the [Meteocat integration](https://github.com/figorr/meteocat).  
+
+Supports animated or static icons with day/night variants, and shows hourly and daily forecasts. Also includes the alerts from the "Situació Meteorològica de Perill service" (SMP).
+
+## Quick Links
+
+- [Installation](Installation)
+- [Configuration](Configuration)   
+- [Uninstallation](Uninstallation)    
+- [Contributing](Contributing)  
+- [License](License)
+
+---
+
+➡️ [Installation](Installation)

@@ -1,0 +1,84 @@
+## Installation
+
+### HACS (Custom Rrepository Method)
+1. Go to **HACS → Frontend → Custom repositories**.
+2. Add this repository: https://github.com/figorr/meteocat-card
+3. Install **Meteocat Card** from HACS.
+
+### HACS (From the Store) - Not available yet
+
+1. Open **HACS**.  
+2. Search for **Meteocat Card** and install it.
+3. Refresh the Lovelace
+
+### Manual
+1. Copy the compiled file `meteocat-card.js` and `meteocat-card-editor.js` to your Home Assistant `www` folder, preferably in a subfolder for organization:
+   
+   ```text
+   /config/www/meteocat-card/meteocat-card.js
+   /config/www/meteocat-card/meteocat-card-editor.js
+   ```
+
+2. Place the icon SVGs that are located in /www/meteocat-card/icons into your Home Assistant setup at:
+
+   ```text
+   /config/www/meteocat-card/icons/
+   ```
+
+3. Add the resource to your Lovelace configuration:
+
+   Go to **Settings > Dashboards > Resources > Add Resource**
+
+   ```yaml
+   url: /local/meteocat-card/meteocat-card.js
+   type: module
+   ```
+
+   ![Meteocat Card resources menu](images/resources_menu.png)
+
+   ![Meteocat Card add resource](images/resources_add.png)
+
+4. Refresh or hard refresh your web browser.
+
+   #### To perform a refresh
+   ##### - On Windows and Linux
+   - Ctrl + F5
+     : This is the universal shortcut for a hard refresh in most browsers. 
+   - Ctrl + Shift + R
+     : This is another common shortcut for a hard refresh. 
+   - Ctrl + Click the Reload Button
+     : You can hold the Ctrl key and click the browser's reload icon to achieve the same result.
+
+   ##### - On Mac
+   - Command + Shift + R
+     : For Chrome, Firefox, and Edge, use this shortcut to force a refresh. 
+   - Shift + Click the Reload Button
+     : In Safari, you can hold the Shift key and click the reload icon to bypass the cache. 
+   - Command + Option + E then Reload
+     : For a hard refresh in Safari, first press Command + Option + E to empty the cache, then click the Reload button in the toolbar.  
+
+## Icon Setup
+
+Icons are delivered with the custom card. If you want to use different icons ... be aware of the following guidelines.
+
+- a- prefix → animated icons (e.g., a-clear-day.svg)
+- s- prefix → static icons (e.g., s-clear-day.svg)
+- -day suffix → daytime icon
+- -night suffix → nighttime icon
+- clear-night ignores the day/night suffix
+
+Example icons:
+```css
+a-clear-day.svg
+a-clear-night.svg
+s-rainy-day.svg
+s-rainy-night.svg
+```
+
+---
+
+📌 Next step: [Configuration](Configuration).
+
+---
+
+⬅️ [Home](Home) | ➡️ [Configuration](Configuration)
