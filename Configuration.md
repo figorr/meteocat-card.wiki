@@ -14,7 +14,6 @@ Use your Meteocat Weather entity to get full functionality including current con
 
    - entity: Your Meteocat Weather entity (e.g., weather.meteocat_yourtown)
    - option_static_icons: true for static icons, false for animated icons
-   - icons: Base path to your SVG icons
 
 The card automatically selects the correct icon based on the current condition and time of day.
 
