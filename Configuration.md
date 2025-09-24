@@ -1,23 +1,61 @@
 ## Configuration
 
+### Before setting up the Metocat Card for the first time
+
+   You need to have some **sun** sensors, timestamp sensors, that provide sunrise and sunset data.
+
+   The easy way is to install the **sun** integration provided by Home Assistant.
+
+   But you can use your own `device_class` **`timestamp`** sensors.
+
+   ![Meteocat Card sun integration 01](images/sun_integration_01.png)
+
+   ![Meteocat Card sun integration 02](images/sun_integration_02.png)
+
+### Pick the card
+
+   ![Meteocat Card custom cards](images/custom_card_menu.png)
+
 ### Using your Meteocat Weather Entity
 
-Use your Meteocat Weather entity to get full functionality including current conditions, hourly and daily forecasts:
+   Use your Meteocat Weather entity to get full functionality including current conditions, hourly and daily forecasts.
+
+   You can use **visual editor** and **code editor** to configure your card.
+
+   #### (a) Visual editor setup
+
+   - ![Meteocat Card visual editor 01](images/visual_editor_01.png)
+
+   - ![Meteocat Card visual editor 02](images/visual_editor_02.png)
+
+   - ![Meteocat Card visual editor 03](images/visual_editor_03.png)
+
+      And **save**
+
+      Sometimes the alerts are not inmediately being shown so you need to perform a refresh at your lovelace or web browser, as explained above.
+
+   #### (b) Code editor setup
 
    ```yaml
    type: custom:meteocat-card
    entity: weather.meteocat_station_id_weather_town_name
    sunrise_entity: sensor.sun_next_rising
-   sunset_entity: sensor.sun_next_setting"
+   sunset_entity: sensor.sun_next_setting
    option_static_icons: false  # set true for static icons
    ```
 
    - entity: Your Meteocat Weather entity (e.g., weather.meteocat_yourtown)
    - option_static_icons: true for static icons, false for animated icons
 
-The card automatically selects the correct icon based on the current condition and time of day.
+     The card automatically selects the correct icon based on the current condition and time of day.
 
-#### Example Lovelace Card
+      #### Example Lovelace Card
+
+- ![Meteocat Card code editor 01](images/code_editor_01.png)
+
+- ![Meteocat Card code editor 01](images/code_editor_02.png)
+
+- ![Meteocat Card code editor 01](images/code_editor_03.png)
 
    ```yaml
    type: custom:meteocat-card
