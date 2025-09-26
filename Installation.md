@@ -1,10 +1,5 @@
 ## Installation
 
-### HACS (Custom Rrepository Method)
-1. Go to **HACS → Frontend → Custom repositories**.
-2. Add this repository: https://github.com/figorr/meteocat-card
-3. Install **Meteocat Card** from HACS.
-
 ### HACS (From the Store) - Not available yet
 
 1. Open **HACS**.  
@@ -42,6 +37,8 @@
    ![Meteocat Card resources menu](images/resources_menu.png)
 
    ![Meteocat Card add resource](images/resources_add.png)
+
+   ![Meteocat Card add resource](images/resources.png)
 
 6. Refresh or hard refresh your web browser.
 
