@@ -1,6 +1,32 @@
 # Troubleshooting (FAQ)
 
-### First time setup
+## First time setup
+
+### ICONS ARE MISSING
+
+When icons looks broken, probably is due to a wrong icon path.
+
+You can see which is the path where the broken icons are pointing to.
+
+1. Right click in the broken icon image 
+2. Copy the URL link of the image. 
+3. Paste the URL link in a text editor. You should see something like this `http://XXX.XXX.X.XX:8123/local/meteocat-card/icons/a-rainy-2-night.svg` 
+4. `/local/meteocat-card/icons/a-rainy-2-night.svg`. This means the card is searching for the icons at `/local/meteocat-card/icons/`
+5. So if you have the icons located in a diferent path. You can edit the icons path using the card code editor.
+6. Open the card switch from visual editor to code editor.
+7. Edit the **iconPath** to point to the correct path, for example to point to **hacsfiles**
+
+```yaml
+type: custom:meteocat-card
+entity: weather.meteocat_station_id_weather_town_name
+option_static_icons: false
+icon_path_type: hacs
+iconPath: /hacsfiles/meteocat-card/icons/
+```
+
+![Meteocat Card edit icons path](images/code_editor_01.png)
+
+### ALERTS ARE MISSING
 
 Sometimes after the firs setup of the card, alerts are not being shown.
 
