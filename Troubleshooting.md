@@ -10,18 +10,19 @@ You can see which is the path where the broken icons are pointing to.
 
 1. Right click in the broken icon image 
 2. Copy the URL link of the image. 
-3. Paste the URL link in a text editor. You should see something like this `http://XXX.XXX.X.XX:8123/local/meteocat-card/icons/a-rainy-2-night.svg` 
-4. `/local/meteocat-card/icons/a-rainy-2-night.svg`. This means the card is searching for the icons at `/local/meteocat-card/icons/`
+3. Paste the URL link in a text editor. You should see something like this `http://XXX.XXX.X.XXX:8123/hacsfiles/meteocat-card/a-cloudy-3-night.svg` 
+4. `/hacs/meteocat-card/a-cloudy-3-night.svg`. This means the card is searching for the icons at `/hacsfiles/meteocat-card/`
 5. So if you have the icons located in a diferent path. You can edit the icons path using the card code editor.
 6. Open the card switch from visual editor to code editor.
-7. Edit the **iconPath** to point to the correct path, for example to point to **hacsfiles**
+7. Edit the **iconPath** to point to the correct path, for example to point to **/config/www/meteocat-card/icons/**
 
 ```yaml
 type: custom:meteocat-card
 entity: weather.meteocat_station_id_weather_town_name
 option_static_icons: false
 icon_path_type: hacs
-iconPath: /hacsfiles/meteocat-card/icons/
+iconPath: /config/www/meteocat-card/icons/
+debug: false
 ```
 
 ![Meteocat Card edit icons path](images/code_editor_01.png)
@@ -54,6 +55,21 @@ A refresh of your lovelace or web browser is needed.
 After the refresh, the alerts are coming back.
 
 ![Meteocat Card alerts loaded](images/alerts_loaded.png)
+
+### DEBUG
+
+You can enable debug at the code editor, setting `debug: true`. By default is set to `false`.
+
+Then you can see the logs in the browser console.
+
+```yaml
+type: custom:meteocat-card
+entity: weather.meteocat_station_id_weather_town_name
+option_static_icons: false
+icon_path_type: hacs
+iconPath: /config/www/meteocat-card/icons/
+debug: true
+```
 
 ---
 

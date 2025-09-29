@@ -1,6 +1,6 @@
 ## Installation
 
-### HACS (From the Store) - Not available yet
+### HACS (From the Store)
 
 1. Open **HACS**.  
 2. Search for **Meteocat Card** and install it.
@@ -67,7 +67,7 @@ So if you are using the visual editor you can pick **manual** or **HACS intallat
 
 In case you are using code editor, the **HACS installation icon path** is the option set by default.
 
-You can edit the icons path if you placed the icons in a different place. You have to edit **iconPath**: `iconPath: /hacsfiles/meteocat-card/icons/`
+You can edit the icons path if you placed the icons in a different place. You have to edit **iconPath**: `iconPath: /hacsfiles/meteocat-card/`
 
 ### Manual installation:
 
@@ -79,7 +79,7 @@ or which is the same:
 
 ### HACS installation:
 
-`/hacsfiles/meteocat-card/icons/`
+`/hacsfiles/meteocat-card/`
 
 #### Visual editor example
 
