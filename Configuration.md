@@ -27,9 +27,16 @@
    ```yaml
    type: custom:meteocat-card
    entity: weather.home
+   default_forecast_view: daily
    option_static_icons: false   # set true for static icons
    icon_path_type: hacs
    iconPath: /hacsfiles/meteocat-card/
+   option_show_sun_info: true
+   option_show_sun_times: true
+   option_show_moon_info: true
+   option_show_moon_times: true
+   debug: false
+   fade_duration: 0.3
    ```
 
    - entity: Your Meteocat Weather entity (e.g., weather.meteocat_yourtown)
@@ -48,9 +55,16 @@
    ```yaml
    type: custom:meteocat-card
    entity: weather.home
+   default_forecast_view: daily
    option_static_icons: false
    icon_path_type: hacs
    iconPath: /hacsfiles/meteocat-card/
+   option_show_sun_info: true
+   option_show_sun_times: true
+   option_show_moon_info: true
+   option_show_moon_times: true
+   debug: false
+   fade_duration: 0.3
    ```
 
    **The card shows:**
@@ -62,13 +76,19 @@
 
 ## Configuration Options
 
-| Option               | Type    | Default                          | Description                                            |
-|----------------------|--------|-----------------------------------|--------------------------------------------------------|
-| `entity`             | string | —                                 | **Required.** Your Meteocat weather entity.            |
-| `option_static_icons`| boolean| `false`                           | Use static icons (`true`) or animated icons (`false`). |
-| `icon_path_type`     | string | `hacs`                            | Use `hacs` or `manual` according to your installation. |
-| `iconPath`           | string | `/hacsfiles/meteocat-card/`       | Path to the folder containing the SVG icons.           |
-| `debug`              | boolean| `false`                           | Use `true` to enable debug.                            |
+| Option                   | Type    | Default                           | Description                                                |
+|--------------------------|-------- |-----------------------------------|------------------------------------------------------------|
+| `entity`                 | string  | —                                 | **Required.** Your Meteocat weather entity.                |
+| `default_forecast_view`  | boolean | `daily`                           | Use daily view (`daily`) or hourly view (`hourly`).        |
+| `option_static_icons`    | boolean | `false`                           | Use static icons (`true`) or animated icons (`false`).     |
+| `icon_path_type`         | string  | `hacs`                            | Use `hacs` or `manual` according to your installation.     |
+| `iconPath`               | string  | `/hacsfiles/meteocat-card/`       | Path to the folder containing the SVG icons.               |
+| `option_show_sun_info`   | boolean | `true`                            | Use `false` to disable sun info sensors.                   |
+| `option_show_sun_times`  | boolean | `true`                            | Use `false` to disable sunrise and sunset sensors.         |
+| `option_show_moon_info`  | boolean | `true`                            | Use `false` to disable moon info sensors.                  |
+| `option_show_moon_times` | boolean | `true`                            | Use `false` to disable moonrise and moonset sensors.       |
+| `debug`                  | boolean | `false`                           | Use `true` to enable debug.                                |
+| `fade_duration`          | float   | `0.3`                             | Value between `0.0` and `1.0` for transition daily/hourly. |
 
 ## Notes
 
@@ -105,10 +125,16 @@ or which is the same:
 ```yaml
 type: custom:meteocat-card
 entity: weather.meteocat_station_id_weather_town_name
+default_forecast_view: daily
 option_static_icons: false
 icon_path_type: hacs
 iconPath: /hacsfiles/meteocat-card/
+option_show_sun_info: true
+option_show_sun_times: true
+option_show_moon_info: true
+option_show_moon_times: true
 debug: false
+fade_duration: 0.3
 ```
 
 ### Using Animated Icons
@@ -116,10 +142,16 @@ debug: false
 ```yaml
 type: custom:meteocat-card
 entity: weather.meteocat_station_id_weather_town_name
+default_forecast_view: daily
 option_static_icons: false
 icon_path_type: hacs
 iconPath: /hacsfiles/meteocat-card/
+option_show_sun_info: true
+option_show_sun_times: true
+option_show_moon_info: true
+option_show_moon_times: true
 debug: false
+fade_duration: 0.3
 ```
 
 ### Using Static Icons
@@ -127,10 +159,16 @@ debug: false
 ```yaml
 type: custom:meteocat-card
 entity: weather.meteocat_station_id_weather_town_name
+default_forecast_view: daily
 option_static_icons: true
 icon_path_type: hacs
 iconPath: /hacsfiles/meteocat-card/
+option_show_sun_info: true
+option_show_sun_times: true
+option_show_moon_info: true
+option_show_moon_times: true
 debug: false
+fade_duration: 0.3
 ```
 
 ## Example Display
@@ -151,11 +189,11 @@ debug: false
 
 ### Daily Forecast:
 
-![Meteocat Card current weather with alerts](images/daily_forecast_2_alerts.png)
+![Meteocat Card current weather without alerts](images/daily_forecast_no_alerts.png)
 
 ### Hourly Forecast:
 
-![Meteocat Card current weather with alerts](images/houryly_forecast_2_alerts.png)
+![Meteocat Card current weather without alerts](images/houryly_forecast_no_alerts.png)
 
 ## Features
 
