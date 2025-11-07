@@ -35,7 +35,7 @@ A refresh of your lovelace or web browser is needed.
 
 ![Meteocat Card no alerts loaded](images/alerts_not_loaded.png)
 
-   #### To perform a refresh
+   #### 6.1 To perform a refresh
    ##### - On Windows and Linux
    - Ctrl + F5
      : This is the universal shortcut for a hard refresh in most browsers. 
@@ -51,10 +51,28 @@ A refresh of your lovelace or web browser is needed.
      : In Safari, you can hold the Shift key and click the reload icon to bypass the cache. 
    - Command + Option + E then Reload
      : For a hard refresh in Safari, first press Command + Option + E to empty the cache, then click the Reload button in the toolbar.
+  
+  #### 6.2 Delete navigation data
+  Sometimes a refresh is not enough and it is mandatory to delete the navigation data from the web browser.
+
+  ##### 6.2.a Chrome
+  ![Delete navigation data Chrome 01](images/delete_navigation_data_chrome_01.png)
+
+  ![Delete navigation data Chrome 02](images/delete_navigation_data_chrome_02.png)
+
+  ##### 6.2.b Firefox
+  ![Delete navigation data Firefox 01](images/delete_navigation_data_firefox_01.png)
+
+  ![Delete navigation data Firefox 02](images/delete_navigation_data_firefox_02.png)
 
 After the refresh, the alerts are coming back.
 
-![Meteocat Card alerts loaded](images/alerts_loaded.png)
+![Meteocat Card alerts loaded](images/daily_forecast_no_alerts.png)
+
+## After first time setup
+
+### NEW CARD FEATURES ARE NOT BEING SHOWN
+Sometimes after a new card update, the new features are not being shown. This requires to perform a web browser refresh or even to delete the navigation data from the web browser. Please follow the guidelines described above for the missing alerts.
 
 ### DEBUG
 
