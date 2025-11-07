@@ -67,7 +67,7 @@ A refresh of your lovelace or web browser is needed.
 
 After the refresh, the alerts are coming back.
 
-![Meteocat Card alerts loaded](images/current_example_1_alert.png)
+![Meteocat Card alerts loaded](images/daily_forecast_no_alerts.png)
 
 ## After first time setup
 
