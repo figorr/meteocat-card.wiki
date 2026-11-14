@@ -29,8 +29,8 @@
    entity: weather.home
    default_forecast_view: daily
    option_static_icons: false   # set true for static icons
-   icon_path_type: hacs
-   iconPath: /hacsfiles/meteocat-card/
+   icon_path_type: marketplace
+   iconPath: /local/community/meteocat-card/
    option_show_sun_info: true
    option_show_sun_times: true
    option_show_moon_info: true
@@ -57,8 +57,8 @@
    entity: weather.home
    default_forecast_view: daily
    option_static_icons: false
-   icon_path_type: hacs
-   iconPath: /hacsfiles/meteocat-card/
+   icon_path_type: marketplace
+   iconPath: /local/community/meteocat-card/
    option_show_sun_info: true
    option_show_sun_times: true
    option_show_moon_info: true
@@ -81,8 +81,8 @@
 | `entity`                 | string  | —                                 | **Required.** Your Meteocat weather entity.                |
 | `default_forecast_view`  | boolean | `daily`                           | Use daily view (`daily`) or hourly view (`hourly`).        |
 | `option_static_icons`    | boolean | `false`                           | Use static icons (`true`) or animated icons (`false`).     |
-| `icon_path_type`         | string  | `hacs`                            | Use `hacs` or `manual` according to your installation.     |
-| `iconPath`               | string  | `/hacsfiles/meteocat-card/`       | Path to the folder containing the SVG icons.               |
+| `icon_path_type`         | string  | `marketplace`                     | Use `marketplace` or `manual` according to your installation. Legacy `hacs` is migrated automatically. |
+| `iconPath`               | string  | `/local/community/meteocat-card/` | Path to the folder containing the SVG icons.          |
 | `option_show_sun_info`   | boolean | `true`                            | Use `false` to disable sun info sensors.                   |
 | `option_show_sun_times`  | boolean | `true`                            | Use `false` to disable sunrise and sunset sensors.         |
 | `option_show_moon_info`  | boolean | `true`                            | Use `false` to disable moon info sensors.                  |
@@ -98,13 +98,19 @@
 
 ## Icon Path Setup
 
-The card needs to know the path to its custom icons. The path depends on how you installed the card, by default HACS installation.
+The card needs to know the path to its custom icons. The path depends on how you installed the card. The default is **Marketplace installation**.
 
-So if you are using the visual editor you can pick **manual** or **HACS intallation**, the card will set the proper icon path.
+In the visual editor, pick **Marketplace installation** or **Manual installation** and the card will set the proper icon path.
 
-In case you are using code editor, the **HACS installation icon path** is the option set by default.
+When using the code editor, **Marketplace installation** is the default option.
 
-You can edit the icons path if you placed the icons in a different place. You have to edit **iconPath**: `iconPath: /hacsfiles/meteocat-card/`
+You can edit the icon path if you placed the icons somewhere else. Change **iconPath** in the card YAML.
+
+### Marketplace installation:
+
+`/local/community/meteocat-card/`
+
+Marketplace installs the icons in the same folder as the card. Existing configurations using `icon_path_type: hacs` or an `/hacsfiles/...` path are migrated automatically to the equivalent `/local/...` path.
 
 ### Manual installation:
 
@@ -113,10 +119,6 @@ You can edit the icons path if you placed the icons in a different place. You ha
 or which is the same:
 
 `/config/www/meteocat-card/icons/`
-
-### HACS installation:
-
-`/hacsfiles/meteocat-card/`
 
 ## Examples
 
@@ -127,8 +129,8 @@ type: custom:meteocat-card
 entity: weather.meteocat_station_id_weather_town_name
 default_forecast_view: daily
 option_static_icons: false
-icon_path_type: hacs
-iconPath: /hacsfiles/meteocat-card/
+icon_path_type: marketplace
+iconPath: /local/community/meteocat-card/
 option_show_sun_info: true
 option_show_sun_times: true
 option_show_moon_info: true
@@ -144,8 +146,8 @@ type: custom:meteocat-card
 entity: weather.meteocat_station_id_weather_town_name
 default_forecast_view: daily
 option_static_icons: false
-icon_path_type: hacs
-iconPath: /hacsfiles/meteocat-card/
+icon_path_type: marketplace
+iconPath: /local/community/meteocat-card/
 option_show_sun_info: true
 option_show_sun_times: true
 option_show_moon_info: true
@@ -161,8 +163,8 @@ type: custom:meteocat-card
 entity: weather.meteocat_station_id_weather_town_name
 default_forecast_view: daily
 option_static_icons: true
-icon_path_type: hacs
-iconPath: /hacsfiles/meteocat-card/
+icon_path_type: marketplace
+iconPath: /local/community/meteocat-card/
 option_show_sun_info: true
 option_show_sun_times: true
 option_show_moon_info: true

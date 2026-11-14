@@ -10,14 +10,25 @@ If you no longer want to use Meteocat Card:
 
    ![Meteocat Card remove resource](images/resources_remove.png)
 
-3. Go to **HACS**.  
-4. Search for **Meteocat Card** and click **Remove**. 
+3. Remove the card from the installer you used:
 
-   ![Remove plugin from HACS](images/remove_hacs.png)  
+   **Marketplace (Home Assistant 2026.11 or newer):**
+   - Go to **Settings > Marketplace**.
+   - Search for **Meteocat Card** and open its repository page.
+   - Select **Remove**.
 
-   After this, **Refresh the Lovelace and your web brower**
+   **HACS (Home Assistant 2026.10 or older):**
+   - Go to **HACS**.
+   - Search for **Meteocat Card** and click **Remove**.
 
-5. Refresh or hard refresh your web browser.
+   ![Remove plugin from HACS](images/remove_hacs.png)
+
+   **Manual installation:**
+   - Delete the card files and icons from `/config/www/meteocat-card/`.
+
+   After this, **Refresh Lovelace and your web browser**.
+
+4. Refresh or hard refresh your web browser.
 
    #### To perform a refresh
    ##### - On Windows and Linux
@@ -36,7 +47,7 @@ If you no longer want to use Meteocat Card:
    - Command + Option + E then Reload
      : For a hard refresh in Safari, first press Command + Option + E to empty the cache, then click the Reload button in the toolbar. 
      
-6. **Restart Home Assistant** again and no trace of Meteocat Card will remain in your Home Assistant setup.
+5. **Restart Home Assistant** if the card or resource remains loaded.
 
 ---
 
