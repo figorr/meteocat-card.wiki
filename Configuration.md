@@ -73,6 +73,7 @@
    - Temperature, humidity, pressure, wind speed, bearing, gust, precipitation, precipitation probability, uv index, sunset* and sunrise*
    - Daily forecast
    - Hourly forecast
+   - Optional forecast trend chart
 
 ## Configuration Options
 
@@ -81,6 +82,7 @@
 | `entity`                 | string  | —                                 | **Required.** Your Meteocat weather entity.                |
 | `default_forecast_view`  | boolean | `daily`                           | Use daily view (`daily`) or hourly view (`hourly`).        |
 | `option_static_icons`    | boolean | `false`                           | Use static icons (`true`) or animated icons (`false`).     |
+| `option_show_chart`      | boolean | `false`                           | Use `true` to show the forecast trend chart.               |
 | `icon_path_type`         | string  | `marketplace`                     | Use `marketplace` or `manual` according to your installation. Legacy `hacs` is migrated automatically. |
 | `iconPath`               | string  | `/local/community/meteocat-card/` | Path to the folder containing the SVG icons.          |
 | `option_show_sun_info`   | boolean | `true`                            | Use `false` to disable sun info sensors.                   |
@@ -89,6 +91,18 @@
 | `option_show_moon_times` | boolean | `true`                            | Use `false` to disable moonrise and moonset sensors.       |
 | `debug`                  | boolean | `false`                           | Use `true` to enable debug.                                |
 | `fade_duration`          | float   | `0.3`                             | Value between `0.0` and `1.0` for transition daily/hourly. |
+
+### Forecast trend chart
+
+The forecast trend chart is disabled by default. Enable it with `option_show_chart: true`:
+
+```yaml
+type: custom:meteocat-card
+entity: weather.home
+option_show_chart: true
+```
+
+The chart follows the selected daily or hourly forecast and moves together with the forecast cards. The daily view shows maximum and minimum temperatures; the hourly view shows the temperature line and precipitation columns in mm.
 
 ## Notes
 
