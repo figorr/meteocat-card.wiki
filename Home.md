@@ -13,7 +13,7 @@
 
 Meteocat Card i a custom Lovelace card for Home Assistant to display weather data from the [Meteocat integration](https://github.com/figorr/meteocat).  
 
-Supports animated or static icons with day/night variants, and shows hourly and daily forecasts. Also includes the alerts from the "Situació Meteorològica de Perill service" (SMP).
+Supports animated or static icons with day/night variants, and shows hourly and daily forecasts. Alerts from the "Situació Meteorològica de Perill service" (SMP) are shown as full-width color-coded rows with their end time; clicking a row opens and highlights its details.
 
 ## Quick Links
 

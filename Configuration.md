@@ -74,6 +74,7 @@
    - Daily forecast
    - Hourly forecast
    - Optional forecast trend chart
+   - Optional full-width SMP alert rows with expiry and clickable details
 
 ## Configuration Options
 
@@ -83,6 +84,9 @@
 | `default_forecast_view`  | boolean | `daily`                           | Use daily view (`daily`) or hourly view (`hourly`).        |
 | `option_static_icons`    | boolean | `false`                           | Use static icons (`true`) or animated icons (`false`).     |
 | `option_show_chart`      | boolean | `false`                           | Use `true` to show the forecast trend chart.               |
+| `option_detail_tap_more_info` | boolean | `true`                         | Use `false` to disable opening the entity more-info dialog from current metrics, temperature, and feels-like. |
+| `option_show_alert_badges` | boolean | `true`                         | Use `false` to hide the colored SMP alert rows while keeping alert details available. |
+| `option_alert_details_collapsed` | boolean | `true`                  | Use `false` to show alert details expanded by default. |
 | `icon_path_type`         | string  | `marketplace`                     | Use `marketplace` or `manual` according to your installation. Legacy `hacs` is migrated automatically. |
 | `iconPath`               | string  | `/local/community/meteocat-card/` | Path to the folder containing the SVG icons.          |
 | `option_show_sun_info`   | boolean | `true`                            | Use `false` to disable sun info sensors.                   |
@@ -103,6 +107,26 @@ option_show_chart: true
 ```
 
 The chart follows the selected daily or hourly forecast and moves together with the forecast cards. The daily view shows maximum and minimum temperatures; the hourly view shows the temperature line and precipitation columns in mm.
+
+### Clickable current details
+
+With `option_detail_tap_more_info: true` (default), current metrics, temperature, and feels-like are clickable when they have a dedicated entity configured or discovered. Clicking, or pressing Enter/Space, opens Home Assistant's more-info dialog for that entity. Values read from weather attributes without their own entity are not marked as clickable.
+
+### Alert badges and details
+
+When Meteocat reports active alerts, the card displays one full-width row for each alert type. Each row uses a warm variation of the official SMP danger color based on the `peligro` attribute: moderate (`1-2`, yellow), high (`3-4`, orange), and very high (`5-6`, red). The row also shows the alert name, a text level, and the end time when available. Rows are ordered by expiry time, soonest first; if two alerts expire at the same time, the higher danger level is shown first.
+
+![Meteocat Card alert badges](images/alerts_badges.png)
+
+Clicking or keyboard-activating a row opens the alert details section, scrolls to the matching alert, and highlights it with the same background color as its badge. Each alert type has its own row and detail block.
+
+![Meteocat Card alert details](images/alerts_details.png)
+
+The visual editor exposes the alert behavior in the **Alert options** section:
+
+![Meteocat Card alert editor options](images/alerts_editor_options.png)
+
+When there are no active alerts, the same row layout shows a green “No alerts” badge. Set `option_alert_details_collapsed: false` to show the details expanded by default. Set `option_show_alert_badges: false` to hide the colored rows while keeping the details section available. The expanded/collapsed state is kept while the card refreshes.
 
 ## Notes
 
@@ -197,19 +221,19 @@ fade_duration: 0.3
 
 (b) 1 alert
 
-![Meteocat Card current weather no alerts](images/current_example_1_alert.png)
+![Meteocat Card current weather with one alert](images/current_example_1_alert.png)
 
-(c) 2 alerts
+(c) Multiple alerts
 
-![Meteocat Card current weather no alerts](images/current_example_2_alerts.png)
+![Meteocat Card current weather with multiple alerts](images/current_example_2_alerts.png)
 
 ### Daily Forecast:
 
-![Meteocat Card current weather without alerts](images/daily_forecast_no_alerts.png)
+![Meteocat Card daily forecast without alerts](images/daily_forecast_no_alerts.png)
 
 ### Hourly Forecast:
 
-![Meteocat Card current weather without alerts](images/houryly_forecast_no_alerts.png)
+![Meteocat Card hourly forecast without alerts](images/houryly_forecast_no_alerts.png)
 
 ## Features
 
@@ -217,6 +241,7 @@ fade_duration: 0.3
 - ✅ Shows a weather icon according to the condition and time of day
 - ✅ Supports animated (a-) or static (s-) icons
 - ✅ Displays hourly and daily forecasts when using a Weather entity
+- ✅ Shows full-width SMP alert rows with expiry, sorting, and click-to-details highlighting
 - 🚧 Lightweight and compatible with Home Assistant 2025+
 - 🛠️ Early stage — more features will be added (styling, additional forecasts, etc.)
 
