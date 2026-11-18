@@ -83,7 +83,7 @@
 | `entity`                 | string  | —                                 | **Required.** Your Meteocat weather entity.                |
 | `default_forecast_view`  | boolean | `daily`                           | Use daily view (`daily`) or hourly view (`hourly`).        |
 | `option_static_icons`    | boolean | `false`                           | Use static icons (`true`) or animated icons (`false`).     |
-| `option_show_chart`      | boolean | `false`                           | Use `true` to show the forecast trend chart.               |
+| `option_show_chart`      | boolean | `true`                            | Use `false` to hide the forecast trend chart.              |
 | `option_detail_tap_more_info` | boolean | `true`                         | Use `false` to disable opening the entity more-info dialog from current metrics, temperature, and feels-like. |
 | `option_show_alert_badges` | boolean | `true`                         | Use `false` to hide the colored SMP alert rows while keeping alert details available. |
 | `option_alert_details_collapsed` | boolean | `true`                  | Use `false` to show alert details expanded by default. |
@@ -98,12 +98,12 @@
 
 ### Forecast trend chart
 
-The forecast trend chart is disabled by default. Enable it with `option_show_chart: true`:
+The forecast trend chart is shown by default. Hide it with `option_show_chart: false`:
 
 ```yaml
 type: custom:meteocat-card
 entity: weather.home
-option_show_chart: true
+option_show_chart: false
 ```
 
 The chart follows the selected daily or hourly forecast and moves together with the forecast cards. The daily view shows maximum and minimum temperatures; the hourly view shows the temperature line and precipitation columns in mm.
