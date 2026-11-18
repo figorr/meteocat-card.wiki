@@ -27,7 +27,7 @@ debug: false
 
 Existing configurations that still use `icon_path_type: hacs` or an `/hacsfiles/meteocat-card/...` path are migrated automatically to `/local/community/meteocat-card/...`.
 
-![Meteocat Card edit icons path](images/code_editor_01.png)
+![Meteocat Card edit icons path](images/icon_path_code_editor.png)
 
 ### ALERTS ARE MISSING
 
