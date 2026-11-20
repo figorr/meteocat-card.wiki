@@ -149,7 +149,11 @@ When Meteocat reports active alerts, the card displays one full-width row for ea
 
 Clicking or keyboard-activating a row opens the alert details section, scrolls to the matching alert, and highlights it with the same background color as its badge. Each alert type has its own row and detail block.
 
-![Meteocat Card alert details](images/alerts_details.png)
+The alert details also show whether the selected alert came from the official API or from the public SMP feed. The label is translated according to your Home Assistant language.
+
+![Meteocat Card alert details with API source](images/alerts_details.png)
+
+![Meteocat Card alert details with public feed source](images/alerts_details_public.png)
 
 The visual editor exposes the alert behavior in the **Alert options** section:
 
@@ -286,6 +290,7 @@ fade_duration: 0.3
 - ✅ Supports animated (a-) or static (s-) icons
 - ✅ Displays hourly and daily forecasts when using a Weather entity
 - ✅ Shows full-width SMP alert rows with expiry, sorting, and click-to-details highlighting
+- ✅ Shows whether each alert comes from the official API or the public SMP feed
 - 🚧 Lightweight and compatible with Home Assistant 2025+
 - 🛠️ Early stage — more features will be added (styling, additional forecasts, etc.)
 
