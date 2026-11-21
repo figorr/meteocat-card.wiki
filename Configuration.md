@@ -143,7 +143,7 @@ With `option_detail_tap_more_info: true` (default), current metrics, temperature
 
 ### Alert badges and details
 
-When Meteocat reports alerts, the card displays one full-width row for each alert type. Each row uses a warm variation of the official SMP danger color based on the `peligro` attribute: moderate (`1-2`, yellow), high (`3-4`, orange), and very high (`5-6`, red). The row also shows the alert name, a text level, and the start and end times when available. Start and end times use the comarca-specific window when the integration exposes it, falling back to the global alert window. Future alerts show an **Upcoming** label and their start time, so they are not mistaken for currently active alerts; once an alert starts, only the end time remains visible. Rows are ordered by expiry time, soonest first; if two alerts expire at the same time, the higher danger level is shown first.
+When Meteocat reports alerts, the card displays one full-width row for each alert type. Each row uses a warm variation of the official SMP danger color based on the `peligro` attribute: moderate (`1-2`, yellow), high (`3-4`, orange), and very high (`5-6`, red). The row also shows the alert name, a text level, and the start and end times when available. Start and end times use the comarca-specific window when the integration exposes it, falling back to the global alert window. Future alerts show an **Upcoming** label and their start time, so they are not mistaken for currently active alerts; once an alert starts, the label changes to **Ends** and shows the end time. Rows are ordered by expiry time, soonest first; if two alerts expire at the same time, the higher danger level is shown first.
 
 ![Meteocat Card alert badges](images/alerts_badges.png)
 
