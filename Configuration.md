@@ -147,7 +147,7 @@ When Meteocat reports alerts, the card displays one full-width row for each aler
 
 ![Meteocat Card alert badges](images/alerts_badges.png)
 
-Clicking or keyboard-activating a row opens the alert details section, scrolls to the matching alert, and highlights it with the same background color as its badge. Each alert type has its own row and detail block.
+Clicking or keyboard-activating a row opens the alert details section, scrolls to the matching alert, and highlights it with the same background color as its badge. The detail header also shows the alert level as a colored pill. Each alert type has its own row and detail block.
 
 The alert details also show whether the selected alert came from the official API or from the public SMP feed. The label is translated according to your Home Assistant language.
 
