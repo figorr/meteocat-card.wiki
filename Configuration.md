@@ -124,7 +124,7 @@ Set `option_show_astronomy: true` to add an **Astronomy** tab next to the daily 
 
 The tab shows a sun hero and two panels:
 
-- **Sun hero:** an interactive globe with continents, the day/night terminator, the subsolar point, and the observer location, plus the current local time and light phase, the sun altitude and direction, the shadow length for a 1.80 m person, a daylight slider that previews any time of day, a **Now** button, and the golden/blue hour ranges.
+- **Sun hero:** an interactive globe with continents, the day/night terminator, the subsolar point, and the observer location, plus the current local time and light phase, the sun altitude and direction, the shadow length for a 1.80 m person, a daylight slider that previews any time of day, a **Now** button, and clickable golden/blue hour ranges.
 - **Sun:** today's sunrise/sunset, solar arc with the current position when visible, daylight duration, next sunrise, solar noon, and current elevation/azimuth.
 - **Moon:** moonrise/moonset, lunar arc with the current position when visible, phase and illumination, next full moon, next new moon, and visible time.
 
