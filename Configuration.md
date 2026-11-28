@@ -86,6 +86,7 @@
 | `default_forecast_view`  | boolean | `daily`                           | Use daily view (`daily`) or hourly view (`hourly`).        |
 | `option_static_icons`    | boolean | `false`                           | Use static icons (`true`) or animated icons (`false`).     |
 | `option_show_chart`      | boolean | `true`                            | Use `false` to hide the forecast trend chart.              |
+| `option_show_astronomy`  | boolean | `false`                           | Use `true` to add the Astronomy tab with sun/moon arcs and next events. |
 | `option_detail_tap_more_info` | boolean | `true`                         | Use `false` to disable opening the entity more-info dialog from current metrics, temperature, and feels-like. |
 | `option_show_alert_badges` | boolean | `true`                         | Use `false` to hide the colored SMP alert rows while keeping alert details available. |
 | `option_alert_details_collapsed` | boolean | `true`                  | Use `false` to show alert details expanded by default. |
@@ -116,6 +117,17 @@ The legend entries are interactive. In the daily view, **Max** and **Min** scrol
 ![Meteocat Card daily forecast trend chart](images/chart_daily.png)
 
 ![Meteocat Card hourly forecast trend chart](images/chart_hourly.png)
+
+### Astronomy tab
+
+Set `option_show_astronomy: true` to add an **Astronomy** tab next to the daily and hourly forecasts. It is disabled by default.
+
+The tab shows two panels:
+
+- **Sun:** today's sunrise/sunset, solar arc with the current position when visible, daylight duration, next sunrise, solar noon, and current elevation/azimuth.
+- **Moon:** moonrise/moonset, lunar arc with the current position when visible, phase and illumination, next full moon, next new moon, and visible time.
+
+The panels are side by side on wide cards and stacked on narrow layouts. Enabling this option requires a recent Meteocat integration version with the astronomy attributes; older installations only provide fallback values.
 
 #### Legend actions
 
