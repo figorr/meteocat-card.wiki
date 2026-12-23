@@ -111,7 +111,7 @@ or which is the same:
 
 #### Visual editor example
 
-![Meteocat Card sun integration 01](images/icon_path_visual_editor.png)
+![Meteocat Card icon path in the visual editor](images/icon_path_visual_editor.png)
 
 #### Code editor example
 
